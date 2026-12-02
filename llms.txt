@@ -43,6 +43,7 @@ We currently manage marketing — Google Business Profile, website, and SEO — 
 
 ## Blog
 
+- Why a dental practice might not show on Google Maps: https://ariadental.ai/blog/dental-practice-not-showing-on-google-maps
 - How a dental office can find out how many calls it misses: https://ariadental.ai/blog/how-many-calls-dental-office-misses
 - What a dental office should ask before choosing an AI receptionist: https://ariadental.ai/blog/questions-to-ask-ai-receptionist-dental
 - What a dental website needs to turn visitors into booked patients: https://ariadental.ai/blog/dental-website-book-more-patients
